@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabulka v HTML</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- highlight.js styl (můžeš zvolit jiný motiv, např. 'atom-one-dark', 'github', 'monokai-sublime') -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+
+    <!-- highlight.js skript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <!-- Inicializace -->
+    <script>hljs.highlightAll();</script>
+
+    <style>
+        body {
+            max-width: 900px;
+            margin: 2em auto;
+            font-family: system-ui, sans-serif;
+        }
+        pre {
+            border-radius: 8px;
+            padding: 1em;
+            background: #f8f8f8;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Mass (1024kg)</th>
+        <th>Diameter (km)</th>
+        <th>Density (kg/m3)</th>
+        <th>Gravity (m/s2)</th>
+        <th>Length of day (hours)</th>
+        <th>Distance from Sun (106km)</th>
+        <th>Mean temperature (°C)</th>
+        <th>Number of moons</th>
+    </tr>
+    <tr>
+        <td>Mercury</td>
+        <td>0,33</td>
+        <td>4,879</td>
+        <td>5427</td>
+        <td>3,7</td>
+        <td>4222.6</td>
+        <td>57,9</td>
+        <td>167</td>
+        <td>0 </td>
+        
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>4,87</td>
+        <td>12,104</td>
+        <td>5243</td>
+        <td>8,9</td>
+        <td>2802</td>
+        <td>108,2</td>
+        <td>464</td>
+        <td>0 </td>
+        
+    </tr>
+    <tr>
+        <td>Earth</td>
+        <td>5,97</td>
+        <td>12,756</td>
+        <td>5514</td>
+        <td>9,8</td>
+        <td>24</td>
+        <td>149,6</td>
+        <td>15</td>
+        <td>1 </td>
+        
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>0,642</td>
+        <td>6,792</td>
+        <td>3933</td>
+        <td>3,7</td>
+        <td>24.7</td>
+        <td>227,9</td>
+        <td>-65</td>
+        <td>2 </td>
+        
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>1898</td>
+        <td>142,984</td>
+        <td>1326</td>
+        <td>23,1</td>
+        <td>9.9</td>
+        <td>778,6</td>
+        <td>-110</td>
+        <td>67 </td>
+        
+    </tr>
+    <tr>
+        <td>Saturn</td>
+        <td>568</td>
+        <td>120,536</td>
+        <td>687</td>
+        <td>9</td>
+        <td>10.7</td>
+        <td>1433,5</td>
+        <td>-140</td>
+        <td>62 </td>
+        
+    </tr>
+    <tr>
+        <td>Uranus</td>
+        <td>86,8</td>
+        <td>51,118</td>
+        <td>1271</td>
+        <td>8,7</td>
+        <td>17.2</td>
+        <td>2872,5</td>
+        <td>-195</td>
+        <td>27 </td>
+        
+    </tr>
+    <tr>
+        <td>Neptune</td>
+        <td>102</td>
+        <td>49,528</td>
+        <td>1638</td>
+        <td>11</td>
+        <td>16.1</td>
+        <td>4495</td>
+        <td>-200</td>
+        <td>14 </td>
+        
+    </tr>
+    <tr>
+        <td>Pluto</td>
+        <td>0,0146</td>
+        <td>2,37</td>
+        <td>2095</td>
+        <td>0,7</td>
+        <td>153,3</td>
+        <td>5906</td>
+        <td>-225</td>
+        <td>5</td>
+        
+    </tr>
+</table>
+
+
+<h2>Tabulka v HTML</h2>
+
+<pre><code class="language-html">
+
+    
+   &lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Mass (1024kg)&lt;/th&gt;
+        &lt;th&gt;Diameter (km)&lt;/th&gt;
+        &lt;th&gt;Density (kg/m3)&lt;/th&gt;
+        &lt;th&gt;Gravity (m/s2)&lt;/th&gt;
+        &lt;th&gt;Length of day (hours)&lt;/th&gt;
+        &lt;th&gt;Distance from Sun (106km)&lt;/th&gt;
+        &lt;th&gt;Mean temperature (°C)&lt;/th&gt;
+        &lt;th&gt;Number of moons &lt;/th&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Mercury&lt;/td&gt;
+        &lt;td&gt;0,33&lt;/td&gt;
+        &lt;td&gt;4,879&lt;/td&gt;
+        &lt;td&gt;5427&lt;/td&gt;
+        &lt;td&gt;3,7&lt;/td&gt;
+        &lt;td&gt;4222.6&lt;/td&gt;
+        &lt;td&gt;57,9&lt;/td&gt;
+        &lt;td&gt;167&lt;/td&gt;
+        &lt;td&gt;0 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Venus&lt;/td&gt;
+        &lt;td&gt;4,87&lt;/td&gt;
+        &lt;td&gt;12,104&lt;/td&gt;
+        &lt;td&gt;5243&lt;/td&gt;
+        &lt;td&gt;8,9&lt;/td&gt;
+        &lt;td&gt;2802&lt;/td&gt;
+        &lt;td&gt;108,2&lt;/td&gt;
+        &lt;td&gt;464&lt;/td&gt;
+        &lt;td&gt;0 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Earth&lt;/td&gt;
+        &lt;td&gt;5,97&lt;/td&gt;
+        &lt;td&gt;12,756&lt;/td&gt;
+        &lt;td&gt;5514&lt;/td&gt;
+        &lt;td&gt;9,8&lt;/td&gt;
+        &lt;td&gt;24&lt;/td&gt;
+        &lt;td&gt;149,6&lt;/td&gt;
+        &lt;td&gt;15&lt;/td&gt;
+        &lt;td&gt;1 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Mars&lt;/td&gt;
+        &lt;td&gt;0,642&lt;/td&gt;
+        &lt;td&gt;6,792&lt;/td&gt;
+        &lt;td&gt;3933&lt;/td&gt;
+        &lt;td&gt;3,7&lt;/td&gt;
+        &lt;td&gt;24.7&lt;/td&gt;
+        &lt;td&gt;227,9&lt;/td&gt;
+        &lt;td&gt;-65&lt;/td&gt;
+        &lt;td&gt;2 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Jupiter&lt;/td&gt;
+        &lt;td&gt;1898&lt;/td&gt;
+        &lt;td&gt;142,984&lt;/td&gt;
+        &lt;td&gt;1326&lt;/td&gt;
+        &lt;td&gt;23,1&lt;/td&gt;
+        &lt;td&gt;9.9&lt;/td&gt;
+        &lt;td&gt;778,6&lt;/td&gt;
+        &lt;td&gt;-110&lt;/td&gt;
+        &lt;td&gt;67 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Saturn&lt;/td&gt;
+        &lt;td&gt;568&lt;/td&gt;
+        &lt;td&gt;120,536&lt;/td&gt;
+        &lt;td&gt;687&lt;/td&gt;
+        &lt;td&gt;9&lt;/td&gt;
+        &lt;td&gt;10.7&lt;/td&gt;
+        &lt;td&gt;1433,5&lt;/td&gt;
+        &lt;td&gt;-140&lt;/td&gt;
+        &lt;td&gt;62 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Uranus&lt;/td&gt;
+        &lt;td&gt;86,8&lt;/td&gt;
+        &lt;td&gt;51,118&lt;/td&gt;
+        &lt;td&gt;1271&lt;/td&gt;
+        &lt;td&gt;8,7&lt;/td&gt;
+        &lt;td&gt;17.2&lt;/td&gt;
+        &lt;td&gt;2872,5&lt;/td&gt;
+        &lt;td&gt;-195&lt;/td&gt;
+        &lt;td&gt;27 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Neptune&lt;/td&gt;
+        &lt;td&gt;102&lt;/td&gt;
+        &lt;td&gt;49,528&lt;/td&gt;
+        &lt;td&gt;1638&lt;/td&gt;
+        &lt;td&gt;11&lt;/td&gt;
+        &lt;td&gt;16.1&lt;/td&gt;
+        &lt;td&gt;4495&lt;/td&gt;
+        &lt;td&gt;-200&lt;/td&gt;
+        &lt;td&gt;14 &lt;/td&gt;
+        
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Pluto&lt;/td&gt;
+        &lt;td&gt;0,0146&lt;/td&gt;
+        &lt;td&gt;2,37&lt;/td&gt;
+        &lt;td&gt;2095&lt;/td&gt;
+        &lt;td&gt;0,7&lt;/td&gt;
+        &lt;td&gt;153,3&lt;/td&gt;
+        &lt;td&gt;5906&lt;/td&gt;
+        &lt;td&gt;-225&lt;/td&gt;
+        &lt;td&gt;5&lt;/td&gt;
+        
+    &lt;/tr&gt;
+&lt;/table&gt;
+</code></pre>
+
+</body>
+</html>
+
+
+    
+
